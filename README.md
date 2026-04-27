@@ -1,14 +1,13 @@
 # MT demo (RU → EN)
 
 FastAPI-обёртка над `Helsinki-NLP/opus-mt-ru-en` для демонстрации машинного перевода
-с подсчётом BLEU и chrF++. Публикуется наружу через Cloudflare Quick Tunnel —
-открывать порты на сервере не требуется.
+с подсчётом BLEU и chrF++. Публикуется наружу через Cloudflare Quick Tunnel.
 
 ## Локальный запуск
 
 ```bash
 cp .env.example .env
-# отредактируй APP_PASSWORD
+# APP_PASSWORD
 docker compose up --build
 ```
 
@@ -60,11 +59,3 @@ chrF++:      100.00
 ```
 
 Без `reference` метрики не печатаются.
-
-## Замечания
-
-- Quick Tunnel выдаёт **новый URL при каждом перезапуске** `cloudflared`.
-  Для постоянного URL — Named Tunnel со своим доменом на Cloudflare.
-- Тексты не логируются и нигде не сохраняются.
-- Модель (~300 MB) запекается в образ при сборке, на старте контейнера
-  ничего не качается.
