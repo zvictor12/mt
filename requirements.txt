@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+transformers>=4.40
+sentencepiece>=0.2
+sacremoses>=0.1
+sacrebleu>=2.4
+torch>=2.2
